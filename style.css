@@ -1,0 +1,60 @@
+body{
+margin:0;
+font-family:Segoe UI;
+background:#f4f7f6;
+display:flex;
+flex-direction:column;
+height:100vh;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+padding:10px;
+background:#0066cc;
+color:white;
+}
+
+textarea{
+flex:1;
+margin:10px;
+padding:15px;
+font-size:20px;
+border-radius:10px;
+border:2px solid #ddd;
+}
+
+.bottom{
+display:flex;
+justify-content:space-between;
+padding:10px;
+}
+
+#micBtn{
+width:60px;
+height:60px;
+border-radius:50%;
+font-size:22px;
+background:#4a5568;
+color:white;
+border:none;
+}
+
+#micBtn.recording{
+background:red;
+}
+
+#mobileKeyboard{
+display:none;
+flex-wrap:wrap;
+padding:5px;
+background:white;
+border-top:1px solid #ccc;
+}
+
+#mobileKeyboard button{
+flex:1 0 12%;
+margin:3px;
+padding:10px;
+font-size:18px;
+}
